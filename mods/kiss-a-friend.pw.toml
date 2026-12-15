@@ -1,0 +1,13 @@
+name = "Kiss a Friend!"
+filename = "kiss-a-friend-2.1.0+26.3.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/VUQV5zGn/versions/JzWN9XYV/kiss-a-friend-2.1.0%2B26.3.jar"
+hash-format = "sha512"
+hash = "f13ce0a7d90203ba81d233c8e9f4628a2e66367085d2fecc6fc5d53ce2c9a8c55cc77b36916dd8184772f88a69affd8e12daebd342795c35bebf279141c54bb7"
+
+[update]
+[update.modrinth]
+mod-id = "VUQV5zGn"
+version = "JzWN9XYV"

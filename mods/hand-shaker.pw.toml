@@ -1,0 +1,13 @@
+name = "Hand Shaker"
+filename = "hand-shaker-fabric-7.0.1-26.1-s.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pdGDkQiy/versions/AZZM7QwQ/hand-shaker-fabric-7.0.1-26.1-s.jar"
+hash-format = "sha512"
+hash = "0e175443a2cc70287ec4b294355d0208b44484ba41611b6a1e3a997fccbb577d372ae7a9eafa9310b66a0a51721ff8a7cd6a405ddfb64a2627d30ef812990d1e"
+
+[update]
+[update.modrinth]
+mod-id = "pdGDkQiy"
+version = "AZZM7QwQ"

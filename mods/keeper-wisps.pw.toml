@@ -1,0 +1,13 @@
+name = "Keeper Wisps"
+filename = "keeper-wisps-1.0.4+26.3+fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1l6SUAKR/versions/6Kz7AVRM/keeper-wisps-1.0.4%2B26.3%2Bfabric.jar"
+hash-format = "sha512"
+hash = "8a5c24c53f8de9f8ad16cb44b312cfccbb7b754132b07b42bf69f959a631d4475cb19f92bcfc84de9a3c31422be2d035fec2238c1b960317d3df220f1aab27f4"
+
+[update]
+[update.modrinth]
+mod-id = "1l6SUAKR"
+version = "6Kz7AVRM"

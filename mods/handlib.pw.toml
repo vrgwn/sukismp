@@ -1,0 +1,13 @@
+name = "HandLib"
+filename = "handlib-26.1-0.0.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/5fYSeoOc/versions/BSCNEPAv/handlib-26.1-0.0.2.jar"
+hash-format = "sha512"
+hash = "f7eab5127eb53d4c0ec86fd0204d9a31fdf9defb4f8024f7b1829161ab99a3e11521632161b356e22729fc6122e62324358a7040d4871c84bc39071af89b7e8e"
+
+[update]
+[update.modrinth]
+mod-id = "5fYSeoOc"
+version = "BSCNEPAv"

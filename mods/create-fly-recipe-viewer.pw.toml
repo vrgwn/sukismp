@@ -1,0 +1,13 @@
+name = "Create Fly: Recipe Viewer"
+filename = "CreateReiViewer-1.0.4+fly-mc26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vMOBLOfr/versions/oaNpjWed/CreateReiViewer-1.0.4%2Bfly-mc26.3.jar"
+hash-format = "sha512"
+hash = "ca36809d1d54382ee6b273b62feb2548ad8a8f3a451cc5dbdea6499fc408f160984ed821524d9e1c0b426417a735871cf107dedb1ba65a65ab4766cef11748ff"
+
+[update]
+[update.modrinth]
+mod-id = "vMOBLOfr"
+version = "oaNpjWed"

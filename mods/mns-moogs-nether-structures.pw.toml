@@ -1,0 +1,13 @@
+name = "MNS - Moog's Nether Structures"
+filename = "MoogsNetherStructures-universal-1.21-3.2.0.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/nGUXvjTa/versions/WpV92AGJ/MoogsNetherStructures-universal-1.21-3.2.0.jar"
+hash-format = "sha512"
+hash = "6458adaa0e4c537d319e3a2bac74dd6c58cb31183609eae303172d9ca778c6acfdda899455970fbb2dc8be7cc8e8bb5a20232d86462753c7cf06667427e4060e"
+
+[update]
+[update.modrinth]
+mod-id = "nGUXvjTa"
+version = "WpV92AGJ"

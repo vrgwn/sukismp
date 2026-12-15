@@ -1,0 +1,13 @@
+name = "Postcard Camera"
+filename = "postcard_camera-fabric-0.1.1-26.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6e2181c73b9661efa3d5eb0852c9d933865e19cd"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9363748
+project-id = 1770587

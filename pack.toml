@@ -1,0 +1,13 @@
+name = "SukiSMP"
+author = "virgiari"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "2e8b682b98ee56dd59db9fe1cac5dcdb7bc032fbffcdfdc609638adc44c09cf9"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.3"

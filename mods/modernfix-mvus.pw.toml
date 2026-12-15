@@ -1,0 +1,13 @@
+name = "ModernFix-mVUS"
+filename = "modernfix-5.27.21-build.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/TjSm1wrD/versions/ZZxMH54x/modernfix-5.27.21-build.1.jar"
+hash-format = "sha512"
+hash = "fc1c157eebaf269b887083b8054d61f765cebfd04a7ef562b37364789024eb3f7d232a0f627802b9022bc987e92cc7a4e5f6e73f77483bcc63be59ecba72b2b7"
+
+[update]
+[update.modrinth]
+mod-id = "TjSm1wrD"
+version = "ZZxMH54x"

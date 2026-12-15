@@ -1,0 +1,13 @@
+name = "Cultural Delights"
+filename = "culturaldelights-26.3-0.19.8.5-refabricated.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/YttyNOFA/versions/6FuNH4o1/culturaldelights-26.3-0.19.8.5-refabricated.jar"
+hash-format = "sha512"
+hash = "b1a1d9179baebce0b335120d9263aa232592f71ea1a790c50f995159cb0602a40449022f8d62240fb9ae7befd532325335d745e1b361b8959d4b6d2a480255be"
+
+[update]
+[update.modrinth]
+mod-id = "YttyNOFA"
+version = "6FuNH4o1"

@@ -1,0 +1,13 @@
+name = "Macaw's Betters"
+filename = "mcwbetters-fabric-26.3-1.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/YwnqoRu0/versions/51GosSax/mcwbetters-fabric-26.3-1.6.jar"
+hash-format = "sha512"
+hash = "abfb29da6ca373ba3310e94604f98c4cae6ff75c8946447fcf27c7328a7a0331eb7fd830ad1f2aed89d29165b5aa4811a2d4a4a7937e1690155a5138bbcb74da"
+
+[update]
+[update.modrinth]
+mod-id = "YwnqoRu0"
+version = "51GosSax"

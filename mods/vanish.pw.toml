@@ -1,0 +1,13 @@
+name = "Vanish"
+filename = "vanish-1.6.17+26.3.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/UL4bJFDY/versions/CKL18gup/vanish-1.6.17%2B26.3.jar"
+hash-format = "sha512"
+hash = "c510392714bcb3b0fd6351df117f8214863a126cc9cee4a0ffe0e31fb7a60e97e3d2a98db7def36eceb513459424b851743857de54dd4ee08b1705f5cc29d889"
+
+[update]
+[update.modrinth]
+mod-id = "UL4bJFDY"
+version = "CKL18gup"

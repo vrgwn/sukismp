@@ -1,0 +1,13 @@
+name = "VeinMiner"
+filename = "veinminer-fabric-2.14.1.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/OhduvhIc/versions/drjxSKGX/veinminer-fabric-2.14.1.jar"
+hash-format = "sha512"
+hash = "6669b6cce26afba678cbd95e8e9364efe5733ae524be6773bd6bc1ab37cd400b9c523510df7bf859f7b033ce0ee94ab11b4785c101edbf2e495a66da598648ea"
+
+[update]
+[update.modrinth]
+mod-id = "OhduvhIc"
+version = "drjxSKGX"

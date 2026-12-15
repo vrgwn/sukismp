@@ -1,0 +1,13 @@
+name = "Quiet Air"
+filename = "quiet-air-1.1.0.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/wPo5kGgL/versions/2zd7uOK6/quiet-air-1.1.0.jar"
+hash-format = "sha512"
+hash = "66625b068a507750d99379de92fd4952f038f8225e507079922277f7b8d38b72947d1589d692a5d27d259701ed0322bac20eb59aff00cb3401458c5ea9cc4202"
+
+[update]
+[update.modrinth]
+mod-id = "wPo5kGgL"
+version = "2zd7uOK6"

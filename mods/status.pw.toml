@@ -1,0 +1,13 @@
+name = "Status"
+filename = "status-fabric-1.2.0+26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/b93awgkg/versions/VQPBzSXH/status-fabric-1.2.0%2B26.3.jar"
+hash-format = "sha512"
+hash = "26b8eecb1d432fd44ac3cb39065df899a6b38699a76a20c3025864788e398979646c1ea023e06588c9134238ac838e3af6f3d337338f0ef6287e56c6626281f9"
+
+[update]
+[update.modrinth]
+mod-id = "b93awgkg"
+version = "VQPBzSXH"

@@ -1,0 +1,13 @@
+name = "Diegesis"
+filename = "diegesis-fabric-26.3-1.0.0-beta.27.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pyljrXOa/versions/dIzioJTJ/diegesis-fabric-26.3-1.0.0-beta.27.jar"
+hash-format = "sha512"
+hash = "ab95af87285e1a514d32117a148bb74438cfe718246bbfde5e918b1fac67095801e6a143fa248c6d20cc7974cc16379dd57f5162f0b3d809bde161af1858c811"
+
+[update]
+[update.modrinth]
+mod-id = "pyljrXOa"
+version = "dIzioJTJ"

@@ -1,0 +1,13 @@
+name = "Create Fly: Extra Recipes"
+filename = "extrarecipes-26.3.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/75fG7IoZ/versions/6F7Czga9/extrarecipes-26.3.jar"
+hash-format = "sha512"
+hash = "7a73bc3170b1881949ac4746a1e42fc0c36b6b964bd6f9060dfa3d69f687854d315a4e65cd9e97f444596915eb980b65ed0b95ba57445797b24d82f3ac1d9ac5"
+
+[update]
+[update.modrinth]
+mod-id = "75fG7IoZ"
+version = "6F7Czga9"
