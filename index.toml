@@ -7,7 +7,7 @@ metafile = true
 
 [[files]]
 file = "mods/almanac.pw.toml"
-hash = "e76673ad9f4b2054548b1141b0c8da495761fa94682fe065dfab04f720112d29"
+hash = "8c46380211b9985f7ccf97ff22644b22d74a32d8f72b1f9137a508624ef76bb7"
 metafile = true
 
 [[files]]
@@ -82,7 +82,7 @@ metafile = true
 
 [[files]]
 file = "mods/carpet-tis-addition.pw.toml"
-hash = "d664ae1889087c4c79ab0eb7bba1ff43cf0cb70c8f6288559044c144ad8e89b3"
+hash = "14a0247b1c2f48456b5fcc49d38a3548cba22de7b724f414b2c0e683ddd282ff"
 metafile = true
 
 [[files]]
@@ -112,17 +112,17 @@ metafile = true
 
 [[files]]
 file = "mods/chunky.pw.toml"
-hash = "7d02bdc1afa6ba722605207d3616b718aae253d37a00f7fd7312a4d16273f517"
+hash = "2d7010a930dfc1963611d271fecd79efb2171074ed3af75ad6c4d84225a1241f"
 metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "83e0dd998deba82a665b4a49ed93f144cc2615d10489ce0b2ed75c96040de4f6"
+hash = "14547eb6c0001ea7845955fecf7c0093c2a66ce838fb3e532096ebb28114d912"
 metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "c8b15776bfb2912e673a3cc42fd68c4b369a00387f941f7b09894e37f36aff33"
+hash = "309d79968b4d5cbca7741eafc2d39c0bb49253a84656541cd68bc9bad5c2cd62"
 metafile = true
 
 [[files]]
@@ -142,32 +142,32 @@ metafile = true
 
 [[files]]
 file = "mods/create-fly-bits-n-bobs-unofficial-port.pw.toml"
-hash = "5ce071bc107d5d5f35932c524003385dc6093191451791aad007bc8c3c345972"
+hash = "40bfd85227dd0139a1e845b98cb1ae0e69cd8e211f7095acb4638b26809ccf04"
 metafile = true
 
 [[files]]
 file = "mods/create-fly-blocks-bogies-unofficial-port.pw.toml"
-hash = "fa1c61b857b3c92b004291102f0bcaf98860f8b6d609a260b90d530ed122a1b9"
+hash = "153b0c0fa864e49331ecbc2684e217cbeb3ccb0e1560ec62bf57e57f1ddf9e23"
 metafile = true
 
 [[files]]
 file = "mods/create-fly-connected-unofficial-port.pw.toml"
-hash = "cad00370aad9e75ac4a5897e99691d8883934defd0c90404dc7d12aaa0ae052d"
+hash = "0662ac5318b5f8afcae72e66637305342d44957ff403e6844691a89ce65a901c"
 metafile = true
 
 [[files]]
 file = "mods/create-fly-crafts-additions-unofficial-port.pw.toml"
-hash = "8fffd9ab9e09a79d229546f160f1824c85691168ced1b57ae4b65e5aacbf5a81"
+hash = "e493dccfa03928599d684bda1753d51a2786e12faad2a318fd63348c611840cf"
 metafile = true
 
 [[files]]
 file = "mods/create-fly-deco.pw.toml"
-hash = "432a244c826d34bdf3cfa8d3447d653217211464d99382772cca73b004e3d8b1"
+hash = "58af58cdea9ba2c4c312a0744f9341f1a2a1ac5da03c838b6c79333db8a4cf7e"
 metafile = true
 
 [[files]]
 file = "mods/create-fly-diesel-generators-unofficial-port.pw.toml"
-hash = "44be0e559aceebe4d005c7ac9379f5aae63e6dd7679a622500edbac3dc38fb05"
+hash = "2fff01dac4ea276d276d2c07f1f86a83a37de619e2bd19ca8a20df8e1cad2ca7"
 metafile = true
 
 [[files]]
@@ -177,17 +177,17 @@ metafile = true
 
 [[files]]
 file = "mods/create-fly-farmers.pw.toml"
-hash = "af07c296fbd90a375b8054ea6a99053af36c20a177cf3daf0d66c9b352285679"
+hash = "303c9d27357843e30860e179800ae84e1c23ab1853193b335b15e272d253f938"
 metafile = true
 
 [[files]]
 file = "mods/create-fly-power-grid-unofficial-port.pw.toml"
-hash = "b582c46e13af4cb7a8cdf70c3a26756b91a679f206212e07f3fa97878c6fa03a"
+hash = "df84de682468d1a380c3706fab511454f07a3c08ad4a7fc203bf7c3a86e7df10"
 metafile = true
 
 [[files]]
 file = "mods/create-fly-recipe-viewer.pw.toml"
-hash = "523567b578c2c76d076095de65011e10ef1e2836dd757889510108a69f7a2eef"
+hash = "9864c9a702ea964d4ed5dabf99fc3246548268abf17a00acf2f748a93939db8a"
 metafile = true
 
 [[files]]
@@ -197,7 +197,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-fly.pw.toml"
-hash = "9b7a4584bae9ed1306176a5f30b4fdd865245babf4453c1348037549d737108c"
+hash = "4660ef2900ce77e8cd7f2f7179d6b816595aabeb50b67e7d5f424040afada65c"
 metafile = true
 
 [[files]]
@@ -212,7 +212,7 @@ metafile = true
 
 [[files]]
 file = "mods/crop-and-kettle.pw.toml"
-hash = "ec9f4959627d7bc60fb9e94aed53a004bec81da3c8b60af043c91424302d22be"
+hash = "4c06cf1d3c721eb499ff2809eb9ddb6da52bab55e85532c7aa9770d252a7b2c6"
 metafile = true
 
 [[files]]
@@ -247,7 +247,7 @@ metafile = true
 
 [[files]]
 file = "mods/diegesis-api.pw.toml"
-hash = "482b46ecc7e96603c8606b7291adaf310ef25a183b62f8a57778297379038c74"
+hash = "ae6ca25b076caad7324413cb28a2a9834d6369141f9498e194b0e461bbc91d56"
 metafile = true
 
 [[files]]
@@ -272,7 +272,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "885cef171cd554df294b04f3076575912e2e13724e0cc25f2b914240e1198a33"
+hash = "dc58c1bbf0b6344f84dcd6f57cd67d61e0eaec018e5492ef93b858dfdbcd4324"
 metafile = true
 
 [[files]]
@@ -337,7 +337,7 @@ metafile = true
 
 [[files]]
 file = "mods/handson-delight.pw.toml"
-hash = "e83c217a9e8808d23d22f162127bf6678d1d43a748310d97309d004bfafa6262"
+hash = "b03c480e26b677de1c922c5c58e261a1fe5668c0ff9dfe7ef9c0afe0657bb2a6"
 metafile = true
 
 [[files]]
@@ -387,17 +387,12 @@ metafile = true
 
 [[files]]
 file = "mods/kiss-a-friend.pw.toml"
-hash = "69e37bc68e82edb5a3e9faf95fbb029e8794d036893a6067f149b680a4a253d4"
+hash = "2e28c7ba243f013fbcb5b5cf6da3b956abd466706d61d270466ed5642a6a5550"
 metafile = true
 
 [[files]]
 file = "mods/krypton.pw.toml"
 hash = "4d8432eed6984a86acf6c9f056755b3f9082eb8fcb5b3f37e96498e7871e40c9"
-metafile = true
-
-[[files]]
-file = "mods/ksyxis.pw.toml"
-hash = "e98be0d8ab66be0359550a512601d5012d12ed3cf79eeff165cf7b71a9d27aa8"
 metafile = true
 
 [[files]]
@@ -507,12 +502,12 @@ metafile = true
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"
-hash = "9d7186830030641e6498c759cce2707fdf4691541bb69976ebc726882751d156"
+hash = "f3a9e417455555742ecdfbd8b93ace320719625ad3d04338f4ac69590e381429"
 metafile = true
 
 [[files]]
 file = "mods/midnightlib.pw.toml"
-hash = "e123189c6bb8b18dee97245c26806a4d64448c3f743e0773c2f4e5929dff145c"
+hash = "f364f593df41130f37f525028432f9a3e1501e5781605482a1f28631cf807284"
 metafile = true
 
 [[files]]
@@ -562,7 +557,7 @@ metafile = true
 
 [[files]]
 file = "mods/my-nethers-delight-refabricated.pw.toml"
-hash = "faa9fd7acf0e78c0d21cf066e6a1262e5fb9fe34ad55598c330cf6f78acc8add"
+hash = "1264baa9024e21e91f2f62a822481386bbb9def097996c4ef8047d7ad3c80ca4"
 metafile = true
 
 [[files]]
@@ -592,12 +587,12 @@ metafile = true
 
 [[files]]
 file = "mods/placeholder-api.pw.toml"
-hash = "4d3d2ad41a037af6f78e2a6c2908c4098bb0b5c03ad0d2711a0c0c6df5e7a172"
+hash = "acb3c6900a0808dafb0f059abe4cfe1b512255802e446a55149cb734f3fe9556"
 metafile = true
 
 [[files]]
 file = "mods/plushables.pw.toml"
-hash = "6be12b287abcd2762eebc04cfa182154e7d7780658a0093167020a501f9cde9a"
+hash = "030a30a586b7f7d773c9e31ce8274815f05377025c86ec0336062fb3a449fd8c"
 metafile = true
 
 [[files]]
@@ -627,7 +622,7 @@ metafile = true
 
 [[files]]
 file = "mods/quiet-air.pw.toml"
-hash = "39dc26c7d32678c34c3f4c3613afa79404ca1a0755721e52b2886f20bf692661"
+hash = "a92721af71406dd500905c0ce1842d36f0c72a1065211fe874099eb8cf1f23c1"
 metafile = true
 
 [[files]]
@@ -682,7 +677,7 @@ metafile = true
 
 [[files]]
 file = "mods/simple-voice-chat.pw.toml"
-hash = "7afcf5614a586c30d89923ee14be0b00ad3ab1ca5c29a024f585576850f9b1bb"
+hash = "6865b44c30baa85a87c344ac9d3e0eb0135e90b26a90a6dc28bf79a363170cf9"
 metafile = true
 
 [[files]]
@@ -772,7 +767,7 @@ metafile = true
 
 [[files]]
 file = "mods/voice-chat-interaction.pw.toml"
-hash = "515239c7c11d4f73b153507862843eef39afbe78d7e1b23eb10296a328a49e78"
+hash = "a70f41fbd5faaae2599d7d664e56e05d63b653d06605523fdad9bcb462277bd8"
 metafile = true
 
 [[files]]
