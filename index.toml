@@ -87,7 +87,7 @@ metafile = true
 
 [[files]]
 file = "mods/carpet.pw.toml"
-hash = "174625cfd3f201e2864edd08a0e195683ae12bc094d8448c44186717d5ead638"
+hash = "0c1b093774cb3af7de7d98b92d9fb0e5d618c9d01e66a6b5a8c061a54f720671"
 metafile = true
 
 [[files]]
@@ -132,7 +132,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-fluid-burner.pw.toml"
-hash = "bcefc0d53b2b030830c5effb2aabf2b06883f96f5e631e67ed013bea3e0243ee"
+hash = "1d4aab5e325cb72cc43e32559faef24ab797b701f47d0f9c2e9e9615e187c504"
 metafile = true
 
 [[files]]
@@ -312,7 +312,7 @@ metafile = true
 
 [[files]]
 file = "mods/get-it-together-drops.pw.toml"
-hash = "d68b63be7716da645892a2b63edd49f1a8ed19f919b39c1acf1de2d6e89bcd7c"
+hash = "b2c7e56b75bfe5122d0c451eabf3b692b54f284094ca01d3daa9c5d83236dd8c"
 metafile = true
 
 [[files]]
@@ -372,7 +372,7 @@ metafile = true
 
 [[files]]
 file = "mods/just-enough-structures.pw.toml"
-hash = "4757fa0b29881391561e3fd981e34583640a0065e9f89f7d7dcbc0c1b85f21df"
+hash = "d3f6ef7419105d14fd0df9f091701e86f9c72b5d31fb6e187199a4bd8182c213"
 metafile = true
 
 [[files]]
@@ -397,7 +397,7 @@ metafile = true
 
 [[files]]
 file = "mods/leaves-be-gone.pw.toml"
-hash = "7e727aee7db779b1a4a5fbec9f090c49ba93f31e200ce5ef9dc1e5927f21604f"
+hash = "7af31ba6f410c0f3d33b60b35de3c2a3a1e8ccba2f479bb36e72232e3984618b"
 metafile = true
 
 [[files]]
@@ -527,7 +527,7 @@ metafile = true
 
 [[files]]
 file = "mods/moogs-structure-lib.pw.toml"
-hash = "8b68c532108d5cdfb74064065640b3bfa46c631de7286dcd05f66a641bdd1514"
+hash = "05af0e82b7454a83963e2effac46127920a994184da7f9c4c2aa6887b083120f"
 metafile = true
 
 [[files]]
@@ -567,7 +567,7 @@ metafile = true
 
 [[files]]
 file = "mods/netherportalfix.pw.toml"
-hash = "367695f84352088f6fd91932c2feae79e88b56f87a58a3ba4ec50310cfb44351"
+hash = "f4cb84e7f15f01f98b162e7607b03be8192cb2df50f6bff0bff80061bee05822"
 metafile = true
 
 [[files]]
@@ -597,7 +597,7 @@ metafile = true
 
 [[files]]
 file = "mods/polymer.pw.toml"
-hash = "f0207aa5d2c72055611c642b78a917e4a274ca73c20cfc4d8722cffcd5395be4"
+hash = "3d332588c1ef0c4ae460d815dee42526f1ebe3d4f7a6fa01b5f3012f3442efd7"
 metafile = true
 
 [[files]]
@@ -777,7 +777,7 @@ metafile = true
 
 [[files]]
 file = "mods/voice-chat-interaction.pw.toml"
-hash = "a70f41fbd5faaae2599d7d664e56e05d63b653d06605523fdad9bcb462277bd8"
+hash = "515239c7c11d4f73b153507862843eef39afbe78d7e1b23eb10296a328a49e78"
 metafile = true
 
 [[files]]
@@ -794,3 +794,11 @@ metafile = true
 file = "mods/yacl.pw.toml"
 hash = "b8cf7111acc042453d826d6fa7725813ac32b65e7b1d026741323387023159a6"
 metafile = true
+
+[[files]]
+file = "set-side-server.ps1"
+hash = "d5f2b0d9d063ed520bd77d661d2fb13af77a06067eb8673df5dfb3306cc8b1e6"
+
+[[files]]
+file = "side-sekarang.txt"
+hash = "0b634f06f014ead9c5d5bdc0d1303ec67862b212bbc095b200a35e846bace8a2"

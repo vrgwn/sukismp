@@ -1,6 +1,6 @@
 name = "Carpet"
 filename = "fabric-carpet-26.3+v260915.jar"
-side = "both"
+side = "server"
 
 [download]
 url = "https://cdn.modrinth.com/data/TQTTVgYE/versions/yt9oDFOj/fabric-carpet-26.3%2Bv260915.jar"

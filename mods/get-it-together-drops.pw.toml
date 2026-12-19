@@ -1,6 +1,6 @@
 name = "Get It Together, Drops!"
 filename = "getittogetherdrops-fabric-26.1.1-1.5.1.jar"
-side = "both"
+side = "server"
 
 [download]
 url = "https://cdn.modrinth.com/data/T0OUgf8P/versions/BOGqc3kp/getittogetherdrops-fabric-26.1.1-1.5.1.jar"
