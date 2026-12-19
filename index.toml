@@ -706,6 +706,16 @@ hash = "be392e50e388ab478131b164a90d1ccb7163b0946334ee12583d3afd6f86c456"
 metafile = true
 
 [[files]]
+file = "mods/sukicore.pw.toml"
+hash = "991f9f1a3736e2d9419a626258c173612e01c86d0ad382e55d54266677998d87"
+metafile = true
+
+[[files]]
+file = "mods/sukiheart.pw.toml"
+hash = "ea6a29c5bf91f31507b46581a728a48aa9719c365b4b9ac878aac8dc859f6331"
+metafile = true
+
+[[files]]
 file = "mods/supermartijn642s-config-lib.pw.toml"
 hash = "30520ec5c59d3dca148a45ffe1e59f2795255b6950bf841f5e56fb836fd196b5"
 metafile = true

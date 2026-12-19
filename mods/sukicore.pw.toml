@@ -1,0 +1,8 @@
+name = "sukicore"
+filename = "sukicore-0.1.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/vrgwn/sukismp/releases/download/sukicore-0.1.0/sukicore-0.1.0.jar"
+hash-format = "sha256"
+hash = "451841ffdea0af7715f1393280b3e863e9842c825b79a8a2ad5c63ca9fb8ef49"
