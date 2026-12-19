@@ -592,7 +592,7 @@ metafile = true
 
 [[files]]
 file = "mods/plushables.pw.toml"
-hash = "030a30a586b7f7d773c9e31ce8274815f05377025c86ec0336062fb3a449fd8c"
+hash = "3bdcb71603c785e61cb069b0a9dc3ede08f593c765bd5613a10571385e781d48"
 metafile = true
 
 [[files]]
@@ -622,7 +622,7 @@ metafile = true
 
 [[files]]
 file = "mods/quiet-air.pw.toml"
-hash = "a92721af71406dd500905c0ce1842d36f0c72a1065211fe874099eb8cf1f23c1"
+hash = "39dc26c7d32678c34c3f4c3613afa79404ca1a0755721e52b2886f20bf692661"
 metafile = true
 
 [[files]]
@@ -794,11 +794,3 @@ metafile = true
 file = "mods/yacl.pw.toml"
 hash = "b8cf7111acc042453d826d6fa7725813ac32b65e7b1d026741323387023159a6"
 metafile = true
-
-[[files]]
-file = "set-side-server.ps1"
-hash = "d5f2b0d9d063ed520bd77d661d2fb13af77a06067eb8673df5dfb3306cc8b1e6"
-
-[[files]]
-file = "side-sekarang.txt"
-hash = "0b634f06f014ead9c5d5bdc0d1303ec67862b212bbc095b200a35e846bace8a2"
