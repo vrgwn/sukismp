@@ -721,6 +721,11 @@ hash = "53b7662a63cff881e728735c3df340d42555bff68d37e337f535f923d828535e"
 metafile = true
 
 [[files]]
+file = "mods/sukicooldown.pw.toml"
+hash = "1b0c5006b7a1e6ab8502f0f800849158d8d5c3338f26d7bc92f8bc9a852969e0"
+metafile = true
+
+[[files]]
 file = "mods/sukicore.pw.toml"
 hash = "991f9f1a3736e2d9419a626258c173612e01c86d0ad382e55d54266677998d87"
 metafile = true

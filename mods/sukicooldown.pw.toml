@@ -1,0 +1,8 @@
+name = "SukiCooldown"
+filename = "sukicooldown-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/vrgwn/sukismp/releases/download/sukicooldown-1.0.0/sukicooldown-1.0.0.jar"
+hash-format = "sha256"
+hash = "6a7209f684db0425523a87a39bc7cfad9120ae4baf84e7d85cd4a208e79e2cff"
