@@ -1,0 +1,13 @@
+name = "Polymorph+"
+filename = "polymorph_plus-fabric-1.6.2+26.3.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/3uT4J18I/versions/MGF00oEH/polymorph_plus-fabric-1.6.2%2B26.3.0.jar"
+hash-format = "sha512"
+hash = "2ede114fe2f7e446a62f2483f258beb27e7cc5f3d7bb3664e83c9e282790f571b3f07ef9589cb3151d01417ea64c0c962ece39ca85f8482670e84788abec6b9b"
+
+[update]
+[update.modrinth]
+mod-id = "3uT4J18I"
+version = "MGF00oEH"

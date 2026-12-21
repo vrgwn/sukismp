@@ -1,13 +1,13 @@
 name = "Create Fly: Crafts & Additions"
-filename = "createaddition-1.7.2.4+fly-mc26.3.jar"
+filename = "createaddition-1.7.2.6+fly-mc26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/7bkhocI9/versions/g8MpVBGM/createaddition-1.7.2.4%2Bfly-mc26.3.jar"
+url = "https://cdn.modrinth.com/data/7bkhocI9/versions/ZIlmHUKC/createaddition-1.7.2.6%2Bfly-mc26.3.jar"
 hash-format = "sha512"
-hash = "bc32ac705c8dfda243436014391b9163c27394587dea07305a156d99711ed6e6e8489e640190e68ead1e0479376b87e666132de739a4b506909b42bc2665d1e5"
+hash = "38e8e7ab004a60afbbf9077156310a6ba0dee09f469c5c2710ff206cd806e97eff13d9ca6781885240dab9b237fab813e4a7bc87e1ab76328816f236a43c1f4a"
 
 [update]
 [update.modrinth]
 mod-id = "7bkhocI9"
-version = "g8MpVBGM"
+version = "ZIlmHUKC"

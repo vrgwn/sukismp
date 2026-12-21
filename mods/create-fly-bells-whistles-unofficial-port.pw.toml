@@ -1,13 +1,13 @@
 name = "Create Fly: Bells & Whistles (Unofficial Port)"
-filename = "BellsAndWhistles-0.4.7+fly-mc26.3.jar"
+filename = "BellsAndWhistles-0.4.7.1+fly-mc26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/uIZsYYiH/versions/3sFrs1Vu/BellsAndWhistles-0.4.7%2Bfly-mc26.3.jar"
+url = "https://cdn.modrinth.com/data/uIZsYYiH/versions/Oakqj3Un/BellsAndWhistles-0.4.7.1%2Bfly-mc26.3.jar"
 hash-format = "sha512"
-hash = "7f24c2a0790d6e7696f618d47f92e3febcd105ab1d05611a7259e916686d5384ceaf6246843a437033800ec5d16652e0005ef63017391fc34dce77ac2ed3e5c0"
+hash = "fc3a82b02db345116de0eed5afe8adc714a69798b3a99b78dcc43ab01d7ce9f0e5b8eea25fbcddf71523c8f20a445b38fa3c23b924de45a958ac17743b130df8"
 
 [update]
 [update.modrinth]
 mod-id = "uIZsYYiH"
-version = "3sFrs1Vu"
+version = "Oakqj3Un"

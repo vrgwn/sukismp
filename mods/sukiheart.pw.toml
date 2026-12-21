@@ -1,8 +1,8 @@
 name = "sukiheart"
-filename = "sukiheart-0.2.2.jar"
+filename = "sukiheart-0.2.7.jar"
 side = "both"
 
 [download]
-url = "https://github.com/vrgwn/sukismp/releases/download/sukiheart-0.2.2/sukiheart-0.2.2.jar"
+url = "https://github.com/vrgwn/sukismp/releases/download/sukiheart-0.2.7/sukiheart-0.2.7.jar"
 hash-format = "sha256"
-hash = "b914ce400fa93f8da9376c6fa14f20085ab91407d7b81670b99f2bd983304a01"
+hash = "decdbde357ff429fc1df9a577778f53d028272f56d3c3c30e062370ded885391"

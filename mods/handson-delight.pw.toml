@@ -1,13 +1,13 @@
 name = "Hands-On Delight"
-filename = "handson_delight-fabric-26.3-1.8.1.jar"
+filename = "handson_delight-fabric-26.3-1.9.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/akw8BJFr/versions/Oy9PJaZH/handson_delight-fabric-26.3-1.8.1.jar"
+url = "https://cdn.modrinth.com/data/akw8BJFr/versions/wO50S32m/handson_delight-fabric-26.3-1.9.1.jar"
 hash-format = "sha512"
-hash = "9ff68d517f47abe61a66e79b45bab78c4b89335f7d2a295c8aabd30c9599efbff4ebe2da5a8fa3b682fc628fe29d5e41ec3add0a290e0c9f275d62da12e28e70"
+hash = "ed98b1b1c5f1ce8cd8ca6552d0eb5fb093ca5d213bb0bc2b9014934dbf9238d974791553c0f3eb0d996b9da3a3ca08551112005720e9a081f112dd40e5a52712"
 
 [update]
 [update.modrinth]
 mod-id = "akw8BJFr"
-version = "Oy9PJaZH"
+version = "wO50S32m"

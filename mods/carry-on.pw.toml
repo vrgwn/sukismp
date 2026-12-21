@@ -1,13 +1,13 @@
 name = "Carry On"
-filename = "carryon-fabric-26.3-2.12.2.jar"
+filename = "carryon-fabric-26.3-2.12.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/joEfVgkn/versions/9UKSKr1K/carryon-fabric-26.3-2.12.2.jar"
+url = "https://cdn.modrinth.com/data/joEfVgkn/versions/cWjr9P8C/carryon-fabric-26.3-2.12.3.jar"
 hash-format = "sha512"
-hash = "36e7c693e3788b4395a5100cf4460b8d1ef16e8783af4f7c78dd83bb1f33b66e08659fa4a33f81a6023bedae1e9741a59b3c3263e17d97ad8a36695486ef1ae2"
+hash = "1ecad6feee225000a76fb01dffb3d811e0dc94acb86a5d534865fbf4842b99e000c787291d7beffd426d2bd247f1c560cc6322e1e5a50d599ef073ea05d971ad"
 
 [update]
 [update.modrinth]
 mod-id = "joEfVgkn"
-version = "9UKSKr1K"
+version = "cWjr9P8C"

@@ -1,13 +1,13 @@
 name = "More Babies"
-filename = "more-babies-26.3+3.1.2-fabric.jar"
+filename = "more-babies-26.3+4.0.0-fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/ZK4bBM3B/versions/J10h9uWE/more-babies-26.3%2B3.1.2-fabric.jar"
+url = "https://cdn.modrinth.com/data/ZK4bBM3B/versions/BlulADuX/more-babies-26.3%2B4.0.0-fabric.jar"
 hash-format = "sha512"
-hash = "bcd604f5f05253839100ac3099e6e9f920055e76e0c043d86d8813630f9008194b9b503032b3119095e75d51b7013e2f46f987a9fbce71c8c2f97d12ac88eb1e"
+hash = "83af7cca5c38f80a240db230634f3968c354daec7fae11397793eafc944d22efc5a76dc52260253ce5872f53e0be5075960de086a531437d56fe929398b18f09"
 
 [update]
 [update.modrinth]
 mod-id = "ZK4bBM3B"
-version = "J10h9uWE"
+version = "BlulADuX"

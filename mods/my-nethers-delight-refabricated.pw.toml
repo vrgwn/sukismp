@@ -1,13 +1,13 @@
 name = "My Nether's Delight Refabricated"
-filename = "mynethersdelight-3.2.0-1.10.4-fabric+26.3.jar"
+filename = "mynethersdelight-3.3.0-1.10.4-fabric+26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/uIOfYdnw/versions/eKPeOtrA/mynethersdelight-3.2.0-1.10.4-fabric%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/uIOfYdnw/versions/sBa1yoLe/mynethersdelight-3.3.0-1.10.4-fabric%2B26.3.jar"
 hash-format = "sha512"
-hash = "7d13b4b26307178f2f97dd2a3194c10c9945aa2278955f17c704d3d78218096761860d39403387d8b9fc2fdaa59d04219a0476ea404eba60298ef75be923727b"
+hash = "7024d203d8876fa40d16293dba0ce936f5efe7c3a536a7313ddd6b21992962da2ae666b1b8149bbc9c00d2fc374ce9f52626ceed7ad44c042a05534d107e46f0"
 
 [update]
 [update.modrinth]
 mod-id = "uIOfYdnw"
-version = "eKPeOtrA"
+version = "sBa1yoLe"

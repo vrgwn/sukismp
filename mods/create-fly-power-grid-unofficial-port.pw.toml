@@ -1,13 +1,13 @@
 name = "Create Fly: Power Grid (Unofficial Port)"
-filename = "PowerGrid-0.6.2.5+fly-mc26.3.jar"
+filename = "PowerGrid-0.6.2.7+fly-mc26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/aCYmmLAn/versions/SYZCfL04/PowerGrid-0.6.2.5%2Bfly-mc26.3.jar"
+url = "https://cdn.modrinth.com/data/aCYmmLAn/versions/pD302aal/PowerGrid-0.6.2.7%2Bfly-mc26.3.jar"
 hash-format = "sha512"
-hash = "50a0f4158f99a0535cc920d1ddb1fd347761e188770d70f1fc2a6cdd2bf3d54817fc214f3441733f84657daaa16442040c2d38bfd1fcc2b57068f9c35a4e1a8e"
+hash = "3ceb5b59cf7b9cc5454eefa38ad73902b03b8d2b3b455359322d145a054f4ae7216c4d9631e71bfa495ae4256f7dbbbdb61616a21bb71279bb3838462341345d"
 
 [update]
 [update.modrinth]
 mod-id = "aCYmmLAn"
-version = "SYZCfL04"
+version = "pD302aal"

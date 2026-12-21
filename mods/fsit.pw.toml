@@ -1,0 +1,13 @@
+name = "FSit"
+filename = "fsit-3.1.0-alpha.2+mc26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/J5NAzRqK/versions/vAcAfhhu/fsit-3.1.0-alpha.2%2Bmc26.3.jar"
+hash-format = "sha512"
+hash = "216341464aeda04963d9a3616b38374492d40af46d0a20b8402ec9e077696bae96fa5119e01973bbe6a0fa84c96c7f359a1db2215bf4447c1b70f8795494c333"
+
+[update]
+[update.modrinth]
+mod-id = "J5NAzRqK"
+version = "vAcAfhhu"

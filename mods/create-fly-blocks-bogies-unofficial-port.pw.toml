@@ -1,13 +1,13 @@
 name = "Create Fly: Blocks & Bogies (Unofficial Port)"
-filename = "BlocksAndBogies-1.0.8.3+fly-mc26.3.jar"
+filename = "BlocksAndBogies-1.0.8.4+fly-mc26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/SJrIeJda/versions/knndEkLg/BlocksAndBogies-1.0.8.3%2Bfly-mc26.3.jar"
+url = "https://cdn.modrinth.com/data/SJrIeJda/versions/EaqoeBPP/BlocksAndBogies-1.0.8.4%2Bfly-mc26.3.jar"
 hash-format = "sha512"
-hash = "a5123010f11ee0589d75b2efea0b1dda8ed6e186d24324b5a3099b65b32d3a909d972b3aef983079eee8890bd0fc0060b2ae0b5ac7cbbc8e0e2c703c4ad26ef7"
+hash = "c00a6bea1d68a0068a044a240f32bbee79b1805aeef3ed1560bfd167e9a01c5e38073f10cc53ff2960380379d39fe2f28e8fdc16c857798183fd8a966d500ac8"
 
 [update]
 [update.modrinth]
 mod-id = "SJrIeJda"
-version = "knndEkLg"
+version = "EaqoeBPP"
