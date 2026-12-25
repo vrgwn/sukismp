@@ -722,7 +722,7 @@ metafile = true
 
 [[files]]
 file = "mods/sukichat.pw.toml"
-hash = "0e04b7c62c8f993f5d6385307a3631aa0e64aa4b77d4c8ab197661c021f8f488"
+hash = "c826b2f5f66252000fb3880b904e582d64f314a76ae5604078aaad7cda3b6acd"
 metafile = true
 
 [[files]]

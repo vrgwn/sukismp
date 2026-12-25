@@ -1,8 +1,8 @@
 name = "SukiChat"
-filename = "sukichat-0.3.0"
+filename = "sukichat-0.3.0.jar"
 side = "both"
 
 [download]
-url = "https://github.com/vrgwn/sukismp/releases/tag/sukichat-0.3.0"
+url = "https://github.com/vrgwn/sukismp/releases/download/sukichat-0.3.0/sukichat-0.3.0.jar"
 hash-format = "sha256"
-hash = "f89c4692544c00aafb27d5683e2add034b4df0ac1795e3ae66dc454bbb0cc923"
+hash = "69fa12b6e31a1b444b6d8b5669b072afa168efdfde17a0e26ea22bb897895e3e"
