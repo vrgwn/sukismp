@@ -22,7 +22,7 @@ metafile = true
 
 [[files]]
 file = "mods/architectury-api.pw.toml"
-hash = "1a23a853305b3f85d9441b3825fe616a92a4b198b059550ff9c6655f48127cc8"
+hash = "6bed3d935e2f950846ed0b3531d6f3cbb37af5b2f14bb32242846a4b606020f8"
 metafile = true
 
 [[files]]
@@ -37,12 +37,12 @@ metafile = true
 
 [[files]]
 file = "mods/bclib.pw.toml"
-hash = "fae3406c549fc1a6d422b419c06c2bab319e6831a30b1a0482e85b5b28271255"
+hash = "f182cd30b883203497d2f378c86a7e5622e6dc4d5d1feda42c3b23fbe014cf49"
 metafile = true
 
 [[files]]
 file = "mods/beautify-refabricated.pw.toml"
-hash = "421291e51b5ce4baba36105dfd3233312d7721057718219546fafec4a00ffebb"
+hash = "3086ba86c0318d0c296e6b3496dc62c6534f1348464a6b263d4648fe870bc7ad"
 metafile = true
 
 [[files]]
@@ -52,12 +52,12 @@ metafile = true
 
 [[files]]
 file = "mods/betterend.pw.toml"
-hash = "a41c3991272e73ac7b45de51c22e0d2ddbb81fbaccd0d0d452f39ba5c534fd49"
+hash = "4dfb7add77321c3655391498ef90dd00de33fbec462c54405670aed6f86790ea"
 metafile = true
 
 [[files]]
 file = "mods/betternether.pw.toml"
-hash = "f73ef008c6f52a767a7f47a77caf52f665d4a95dd0f46352ca12151270de6b6b"
+hash = "a6aa62a5a36d115d9d0aeb1695d9643a209bc65bb02242e920360ed0b34f13b2"
 metafile = true
 
 [[files]]
@@ -72,7 +72,7 @@ metafile = true
 
 [[files]]
 file = "mods/c2me-fabric.pw.toml"
-hash = "83605dc56161a8686aa18a75add65f97c7f2f8bb7132eedde0bb53eca0fc67c8"
+hash = "6cd128adb749418cc873c562baa4440f373fe00e026d6b9ff10790a7975e815e"
 metafile = true
 
 [[files]]
@@ -92,7 +92,7 @@ metafile = true
 
 [[files]]
 file = "mods/carry-on.pw.toml"
-hash = "61c9e8410952d079a84f32f4ccde87c16350ed39dbf9b8097a2f84d4c9a70500"
+hash = "c6e95131fdb55eabf0f9d46ce84e495d4d557ceb191cee2d3c125bb09964f93d"
 metafile = true
 
 [[files]]
@@ -127,7 +127,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "1a2dbfd10502b9df7f9f4819ffbfc687cef42697ce1fbf4b4b27374573362107"
+hash = "404ce7f7d994713540212e8629c81751683f4ec7d0a520666c6e7f5232dadaca"
 metafile = true
 
 [[files]]
@@ -232,7 +232,7 @@ metafile = true
 
 [[files]]
 file = "mods/delight-lib.pw.toml"
-hash = "765ae5e8e22f2ff3e96cd1a8176e778d8759064707fcc455fc6b9470810705dd"
+hash = "feb8ecbd9a619ca7d9dc00e2e21a2ff05744ef02a5647f3b359a5e9fae6157d1"
 metafile = true
 
 [[files]]
@@ -252,7 +252,7 @@ metafile = true
 
 [[files]]
 file = "mods/diegesis-api.pw.toml"
-hash = "a510f92aa43ba6ea557e6dd7b03bb704ecd2b0820ae19d13ba27cc38e0a337af"
+hash = "2a3c51a96d124c03dca5402d298933eb0bc2304a2a55688e83f72705dc05b546"
 metafile = true
 
 [[files]]
@@ -262,7 +262,7 @@ metafile = true
 
 [[files]]
 file = "mods/double-doors.pw.toml"
-hash = "e0e097fbccc6e5e8afd964b72360d6ad92110abeb5589e77f914442fe5945449"
+hash = "482f44ef3da3d927caa7e1a02f14c81e2ae8cd40efc41d5142507368e2ea06c1"
 metafile = true
 
 [[files]]
@@ -347,7 +347,7 @@ metafile = true
 
 [[files]]
 file = "mods/handson-delight.pw.toml"
-hash = "9e0d1cb63e4e15e0f3ba62a44ed4cd937df86b31116c16ea80ddf28861119a5d"
+hash = "b6d5f8a8e36dcdef7a6835015cad1cdb7529c7872052d909049668382bfb0f60"
 metafile = true
 
 [[files]]
@@ -392,7 +392,7 @@ metafile = true
 
 [[files]]
 file = "mods/khazodacore.pw.toml"
-hash = "4a98a481ea2c082c1285f9457766bd0600c3f11eefcf376569c9d377813f3a2a"
+hash = "14c433d09625061334eabc1cf21d1aea1ba4f544b75533a38d74c9135a63398b"
 metafile = true
 
 [[files]]
@@ -532,7 +532,7 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix-mvus.pw.toml"
-hash = "f68c04f2c9e9b86df2d9179e2a394b6e3974cf666aec7daa533c352f725c7042"
+hash = "1d87a1ec269b68380b29f407db2901e8d5fac0652dbe8044a7ddf08d35761ce5"
 metafile = true
 
 [[files]]
@@ -557,7 +557,7 @@ metafile = true
 
 [[files]]
 file = "mods/more-delight.pw.toml"
-hash = "e132ea9215f9d5009297198b9fe048dff89c75f99d1c0fc18816932bfbd2607a"
+hash = "5d3695cdcd17f230a9aaa2fbbcc388286895c9081e559568bc0ebf6d96581191"
 metafile = true
 
 [[files]]
@@ -592,7 +592,7 @@ metafile = true
 
 [[files]]
 file = "mods/ping-wheel.pw.toml"
-hash = "bc41a7ee1a41621039f0f9c1421cf373e7f7a85e9b5f655ef90a7403bf1d73fd"
+hash = "8107dccb22b2bc37ad6a4c4bfa3a8ad93769087e178a8d071d5ee1fd81def090"
 metafile = true
 
 [[files]]
@@ -647,7 +647,7 @@ metafile = true
 
 [[files]]
 file = "mods/reconnectible-chains.pw.toml"
-hash = "f5ff50df88dcffbcb3f258f4942847507ffdae14064df8fd3203060a0abd9c0d"
+hash = "f12344f1b0546dea2fbd7c26ffd613aa527951a80e18229f3ed41805647ba331"
 metafile = true
 
 [[files]]
@@ -718,6 +718,11 @@ metafile = true
 [[files]]
 file = "mods/structure-layout-optimizer.pw.toml"
 hash = "53b7662a63cff881e728735c3df340d42555bff68d37e337f535f923d828535e"
+metafile = true
+
+[[files]]
+file = "mods/sukichat.pw.toml"
+hash = "29de243d3b8f194523325fcfad783edac599a91591eda75584768c0e1f0acc96"
 metafile = true
 
 [[files]]
@@ -812,7 +817,12 @@ metafile = true
 
 [[files]]
 file = "mods/worldweaver.pw.toml"
-hash = "440b39919d97d7cd51ed7dd5120df18756a96bc6b1772f64e1f5de6d29fe760e"
+hash = "ae89056e7ee928b838b7f46847947cfb5fab7d998c109af399dd34fad3c7dccf"
+metafile = true
+
+[[files]]
+file = "mods/wunderlib.pw.toml"
+hash = "272ca1ab9c22d35dcfe43265209a25e787c48a1095b9815b4ba705155d21a007"
 metafile = true
 
 [[files]]

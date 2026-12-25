@@ -1,13 +1,13 @@
 name = "KhazodaCore"
-filename = "khazodacore-fabric-1.1.0+26.3.jar"
+filename = "khazodacore-fabric-1.2.1+26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/336usnuE/versions/kQhte0tF/khazodacore-fabric-1.1.0%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/336usnuE/versions/TuPtVoIQ/khazodacore-fabric-1.2.1%2B26.3.jar"
 hash-format = "sha512"
-hash = "abfc4cbda93b0eab104969c2f34fcd47d1dbd778ace818bea6672b3212971bb0c3c00029bee1756e5934876f319e15df7661cd5549f3ac3a0706746ee97100f4"
+hash = "f6f5bc94c878adc81b0ee3981240fdf34d8a330ab9d96ca594a8dcf4506abcb6b6862048709a39566fdd9a14b3621d35ce5ca55f4a34313b7fa3ff8219c31a37"
 
 [update]
 [update.modrinth]
 mod-id = "336usnuE"
-version = "kQhte0tF"
+version = "TuPtVoIQ"

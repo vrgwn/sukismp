@@ -1,0 +1,13 @@
+name = "WunderLib"
+filename = "wunderlib-26.303.0-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8O0Adq7w/versions/fBmgx2P5/wunderlib-26.303.0-fabric.jar"
+hash-format = "sha512"
+hash = "bbcd244dbb85cd8acd6cccdb56f50ad0e253e9d8c711b95255dcde6b81078ed0c9a14b0eb0ba3006a6b034c6f1b48ae9bdf71848099a92f1853150bca6755c67"
+
+[update]
+[update.modrinth]
+mod-id = "8O0Adq7w"
+version = "fBmgx2P5"
