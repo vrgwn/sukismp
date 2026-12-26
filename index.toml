@@ -302,7 +302,7 @@ metafile = true
 
 [[files]]
 file = "mods/ferrite-core.pw.toml"
-hash = "6e39103786c6f5cf810a3e6d4dce639cffbf432b0622d1691cd1862bc308358f"
+hash = "069d81cab53c0141459ad4d70bcf3e10f17652f24cc62d3b4a0fc2cd2b700871"
 metafile = true
 
 [[files]]
@@ -417,7 +417,7 @@ metafile = true
 
 [[files]]
 file = "mods/lithium.pw.toml"
-hash = "da92c42765679eaa6ace02c4b5eae83a923e0436f2421b6b5c8a79d52fe83256"
+hash = "e261f22c7f691acd2d361877e7142f71060d14f3d4cac4110940137c20ce997a"
 metafile = true
 
 [[files]]
@@ -667,7 +667,7 @@ metafile = true
 
 [[files]]
 file = "mods/scalablelux.pw.toml"
-hash = "35cdd5ee6d894a2448a023de7d58143d6eabc34474da8b7337c89481dec1756f"
+hash = "d8933d8214355ceb7022346c2fd97e08b2669271c9f8d4bc095f93426ceef4f7"
 metafile = true
 
 [[files]]
@@ -757,7 +757,7 @@ metafile = true
 
 [[files]]
 file = "mods/terralith.pw.toml"
-hash = "595beba38aa39d2a82da2d050514eab8c88f923175a2ddb70d5a69a65436451d"
+hash = "11753ff4740122b98d7b0aae3eccda9a4ff289c23448c7abfd0c8dbc425b10c7"
 metafile = true
 
 [[files]]
