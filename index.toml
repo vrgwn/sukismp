@@ -67,7 +67,7 @@ metafile = true
 
 [[files]]
 file = "mods/biomes-o-plenty.pw.toml"
-hash = "bafc445b8ad7ad1373f06338323702acf290ce85437e193cda0307793d21f688"
+hash = "fd5e802ccf4493569139c00ca13d8ea2992e4d9ce7b3ffcec72018de236b2e2d"
 metafile = true
 
 [[files]]
@@ -142,37 +142,37 @@ metafile = true
 
 [[files]]
 file = "mods/create-fly-bells-whistles-unofficial-port.pw.toml"
-hash = "fcb0529c327ac5575b60af87b73a6fd8d91f661c2fa64c0de9274b2dad317551"
+hash = "9c6f20c87f7d6aa561c2570273716104d87c9d6eae2ffed62c3943480b655a9e"
 metafile = true
 
 [[files]]
 file = "mods/create-fly-bits-n-bobs-unofficial-port.pw.toml"
-hash = "f4e1f8cdaf33f358c0767c73c93229853f513b12c7260bd95b81d555ef74c243"
+hash = "041f8432409c98ec9a1e37a563d1fd52230af5e61940ad09f1a3b6c6edd2d756"
 metafile = true
 
 [[files]]
 file = "mods/create-fly-blocks-bogies-unofficial-port.pw.toml"
-hash = "fa1c61b857b3c92b004291102f0bcaf98860f8b6d609a260b90d530ed122a1b9"
+hash = "845972df99d5d7f468ab719c4f3d76824960f43e82e63203408971316408abc1"
 metafile = true
 
 [[files]]
 file = "mods/create-fly-connected-unofficial-port.pw.toml"
-hash = "f048df13cbb11cd1b3d6090ceec3fbcd07ad07a0cddd70db8a25bed08177a9b8"
+hash = "95f28a50a8069e455358838901819b3b736a6599bb0232a9df3b2ca7e3e4f890"
 metafile = true
 
 [[files]]
 file = "mods/create-fly-crafts-additions-unofficial-port.pw.toml"
-hash = "2cf3d549284946f8475613f5047c910c6a754f17ce74c5c5f96a06be288d2264"
+hash = "9204093c2826eb716049384cb967c3466be90ad8314ffecee2934a1742cb050d"
 metafile = true
 
 [[files]]
 file = "mods/create-fly-deco.pw.toml"
-hash = "db56f5f0c437303c401425e84f5a1cfb6e8c18c94aa47da46adfc708c71052bc"
+hash = "d7a593feb51f81f2f3ed79503a3dc4c70b1aaa7e043cf14d1d6055bbd45db43c"
 metafile = true
 
 [[files]]
 file = "mods/create-fly-diesel-generators-unofficial-port.pw.toml"
-hash = "ed8401e94cfef308281aac74962528417851d436787a1c056c4664fdea14cd5c"
+hash = "4890060ed7be60546e55d77d00baee4766218398c4fcca696851cd05326d3629"
 metafile = true
 
 [[files]]
@@ -182,17 +182,17 @@ metafile = true
 
 [[files]]
 file = "mods/create-fly-farmers.pw.toml"
-hash = "af07c296fbd90a375b8054ea6a99053af36c20a177cf3daf0d66c9b352285679"
+hash = "337930a48e47dffac686d6f940fba8fa17e9a41456082ae83c36333d6c7470a4"
 metafile = true
 
 [[files]]
 file = "mods/create-fly-power-grid-unofficial-port.pw.toml"
-hash = "7a47d63207af5f9a723416646f07088d0d030b962cff35c860d2416b3c524b8c"
+hash = "20c3b1fe8d42eee8e9aab439d056b953b5701b1294e280606033d3009d0c5ebe"
 metafile = true
 
 [[files]]
 file = "mods/create-fly-recipe-viewer.pw.toml"
-hash = "523567b578c2c76d076095de65011e10ef1e2836dd757889510108a69f7a2eef"
+hash = "88ec7e9584a1802189360ee659f0c2bd09b6aba69a61dc1795b574d2852cb2c3"
 metafile = true
 
 [[files]]
@@ -252,7 +252,7 @@ metafile = true
 
 [[files]]
 file = "mods/diegesis-api.pw.toml"
-hash = "2a3c51a96d124c03dca5402d298933eb0bc2304a2a55688e83f72705dc05b546"
+hash = "281c2617868bcb8e8b25b2cfac955939cb9009bad6ae873d4a675c707557b4ab"
 metafile = true
 
 [[files]]
@@ -572,7 +572,7 @@ metafile = true
 
 [[files]]
 file = "mods/naturalist.pw.toml"
-hash = "15e7405fb9ffa10e8b64234e41ab5031a0ea3c20625aeac25e23334c8f1307c0"
+hash = "7e0af0f249e3a210c7418cf8325e776912dcb7af41a4d8037afbed68e767a281"
 metafile = true
 
 [[files]]
@@ -741,8 +741,13 @@ hash = "65c1180e8442a9c58a83a4051f7c718d73938d3d26f80a16a41cfe5f1d959b81"
 metafile = true
 
 [[files]]
+file = "mods/sukinugget.pw.toml"
+hash = "a351fff79c83f9a8a04f47df8a58c409901b0cae06242bcc937ac1ce952bb5b9"
+metafile = true
+
+[[files]]
 file = "mods/supermartijn642s-config-lib.pw.toml"
-hash = "30520ec5c59d3dca148a45ffe1e59f2795255b6950bf841f5e56fb836fd196b5"
+hash = "55a43fa317a698b103c4e97650ef0d281ca09fa3ce2eba5c87b014953ec4992e"
 metafile = true
 
 [[files]]

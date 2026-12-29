@@ -1,13 +1,13 @@
 name = "Create Fly: Bits 'n' Bobs"
-filename = "CreateBitsnBobs-2.3.5.5+fly-mc26.3.jar"
+filename = "CreateBitsnBobs-2.3.5.6+fly-mc26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/89B8utMl/versions/eBUg96Vv/CreateBitsnBobs-2.3.5.5%2Bfly-mc26.3.jar"
+url = "https://cdn.modrinth.com/data/89B8utMl/versions/ax8ySC8V/CreateBitsnBobs-2.3.5.6%2Bfly-mc26.3.jar"
 hash-format = "sha512"
-hash = "d3a4973df3516df8c5e3f410a628a9ad15c80b01ec196e0d29ad82c51b03a09609b20dbb6e8b9f5fffb1ff040f002efcb4486178584f55f8826ddb40cb1ea5c5"
+hash = "95541f73b90aa912f208c56f5b1aaae740dfa92ba86b7b68bc62a01a83d0e5e7419a74ecf293494d3863172e819b03b2f7aa1a6ee784474defbc68eeae1f2476"
 
 [update]
 [update.modrinth]
 mod-id = "89B8utMl"
-version = "eBUg96Vv"
+version = "ax8ySC8V"

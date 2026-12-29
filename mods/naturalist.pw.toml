@@ -1,13 +1,13 @@
 name = "Naturalist"
-filename = "naturalist-2.0.7-fabric-26.3.jar"
+filename = "naturalist-2.1.2-fabric-26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/F8BQNPWX/versions/4SzCjLeS/naturalist-2.0.7-fabric-26.3.jar"
+url = "https://cdn.modrinth.com/data/F8BQNPWX/versions/FA2DESX9/naturalist-2.1.2-fabric-26.3.jar"
 hash-format = "sha512"
-hash = "69ab0b21eddb4ca33e082be27803ddaff6f9241a1f33d05e6b0579dd62b1c90955e0d12cb855d05e8769bc46cb866a6f1c57951c01962def31505fda0217820c"
+hash = "9808cd08a773241c83938d91725ab164ae6b53dfac9599274846518c66754cfd50d7d327f3bb47a07c490893a6182e7ed0bc3b674f2c7ad9eb54b80bede900fe"
 
 [update]
 [update.modrinth]
 mod-id = "F8BQNPWX"
-version = "4SzCjLeS"
+version = "FA2DESX9"

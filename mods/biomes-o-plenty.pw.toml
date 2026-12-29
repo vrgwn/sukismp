@@ -1,13 +1,13 @@
 name = "Biomes O' Plenty"
-filename = "BiomesOPlenty-fabric-26.3-26.3.0.0.21.jar"
+filename = "BiomesOPlenty-fabric-26.3-26.3.0.0.22.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/HXF82T3G/versions/DdHnfIrt/BiomesOPlenty-fabric-26.3-26.3.0.0.21.jar"
+url = "https://cdn.modrinth.com/data/HXF82T3G/versions/YdMRZFee/BiomesOPlenty-fabric-26.3-26.3.0.0.22.jar"
 hash-format = "sha512"
-hash = "6a0b2ed06345f1487e802c1251a2c941a73e8f5ea649fb324fb4220bb6300289951b4004f88f736b700a24239113ffb74752fb12a8bf21a91e5c15b36b9b9d13"
+hash = "dce29352cba00433ecb57af862dfa1bc997e0e85fd89982d0b4cde313da1a0d1edf01ec31b4b3b0393520f48979275cc26710517295ff0791d3bbee49467f53c"
 
 [update]
 [update.modrinth]
 mod-id = "HXF82T3G"
-version = "DdHnfIrt"
+version = "YdMRZFee"

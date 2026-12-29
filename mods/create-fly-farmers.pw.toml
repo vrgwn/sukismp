@@ -1,13 +1,13 @@
 name = "Create Fly: Farmer's Recipes"
-filename = "FarmersCreate-2.0.0.1+fly-mc26.3.jar"
+filename = "FarmersCreate-2.0.0.2+fly-mc26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/khFvZSro/versions/NF19pS3M/FarmersCreate-2.0.0.1%2Bfly-mc26.3.jar"
+url = "https://cdn.modrinth.com/data/khFvZSro/versions/YU0vvVUL/FarmersCreate-2.0.0.2%2Bfly-mc26.3.jar"
 hash-format = "sha512"
-hash = "999b8c218049614420de6e11f4248cd6a0970dbd2ff3e4cbc581341b4533e6b13f68e0a014daf627b1a3dc7c21b0fdae68f7595dc4be9945df39181b020c96df"
+hash = "5840be3fe839fd8295d261cf089f76058fe0be0e2f83d1587799b29331a1dd3fe9e42da14c1cb4f5fe68a1dd61343126e8a2b9a08c5e83722b1c0d6178861e7d"
 
 [update]
 [update.modrinth]
 mod-id = "khFvZSro"
-version = "NF19pS3M"
+version = "YU0vvVUL"

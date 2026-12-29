@@ -1,0 +1,8 @@
+name = "SukiNugget"
+filename = "sukinugget-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/vrgwn/sukismp/releases/download/sukinugget-1.0.0/sukinugget-1.0.0.jar"
+hash-format = "sha256"
+hash = "8eb1db56eb4f2fc5631bbca38d7d5afd18c481f298a7ba0a34678aaee17133a3"

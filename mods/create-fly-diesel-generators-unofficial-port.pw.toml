@@ -1,13 +1,13 @@
 name = "Create Fly: Diesel Generators (Unofficial Port)"
-filename = "CreateDieselGenerators-1.3.16+fly-mc26.3.jar"
+filename = "CreateDieselGenerators-1.3.16.1+fly-mc26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/AfUI0xBG/versions/OrTY71Ql/CreateDieselGenerators-1.3.16%2Bfly-mc26.3.jar"
+url = "https://cdn.modrinth.com/data/AfUI0xBG/versions/kfCv7dOu/CreateDieselGenerators-1.3.16.1%2Bfly-mc26.3.jar"
 hash-format = "sha512"
-hash = "2fcfba7f241353ecd19cf21db400f60f4c4bf7d3e1f80f20d2665d116ca260fada8783d74c73f9d1de0fede770d8b5c88afc11d5c32cc2a8013237155527bef0"
+hash = "c948e3641554aec627308b5991f9897e0c8f6a5ff68547b00a2e6c8ec4ccc5bd0e9cc619c500369c0f0efa953a4dd5c1e4dfe35347edf8c38874231c6ad2cd94"
 
 [update]
 [update.modrinth]
 mod-id = "AfUI0xBG"
-version = "OrTY71Ql"
+version = "kfCv7dOu"
