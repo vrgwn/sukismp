@@ -1,13 +1,13 @@
 name = "Double Doors"
-filename = "doubledoors-26.3.0-7.6.jar"
+filename = "doubledoors-26.3.0-7.7.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/JrvR9OHr/versions/g6GmbB9v/doubledoors-26.3.0-7.6.jar"
+url = "https://cdn.modrinth.com/data/JrvR9OHr/versions/IFkH9f3y/doubledoors-26.3.0-7.7.jar"
 hash-format = "sha512"
-hash = "672335cd18ef195c8e2423743389e7a6a9be9f150e4d0016c8185d9cdf12e735846452a43f1d84af62df9d0b2ad302da1a4078efcebe45c0ea5990cacdf03e83"
+hash = "a1825356d496f69329b911c322d20629a1554f749827590623e0bf9b17d6999bc527505298c2f2c879cbad018eaf7b128e1dff9df3c507e6501778a37a39124b"
 
 [update]
 [update.modrinth]
 mod-id = "JrvR9OHr"
-version = "g6GmbB9v"
+version = "IFkH9f3y"

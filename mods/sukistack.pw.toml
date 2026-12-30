@@ -1,0 +1,8 @@
+name = "SukiStack"
+filename = "sukistack-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/vrgwn/sukismp/releases/download/sukistack-1.0.0/sukistack-1.0.0.jar"
+hash-format = "sha256"
+hash = "1c6a208e9d8e7b168e146788457c57280c26348f2940f6d193a188c90cd138c8"

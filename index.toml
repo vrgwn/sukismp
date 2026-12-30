@@ -127,7 +127,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "404ce7f7d994713540212e8629c81751683f4ec7d0a520666c6e7f5232dadaca"
+hash = "ef4310615bbda2318e1bdf23da64c8862f6a7890369f5752ab69899fee502d73"
 metafile = true
 
 [[files]]
@@ -262,7 +262,7 @@ metafile = true
 
 [[files]]
 file = "mods/double-doors.pw.toml"
-hash = "482f44ef3da3d927caa7e1a02f14c81e2ae8cd40efc41d5142507368e2ea06c1"
+hash = "912cab64ee6e0b795f3e489e23365e3e2f99a2c16f1c11a957223b5d9497d60a"
 metafile = true
 
 [[files]]
@@ -662,7 +662,7 @@ metafile = true
 
 [[files]]
 file = "mods/rustic-delight.pw.toml"
-hash = "5c936adcf3613da5f24d56ed8d3bed5b2414881e45ea7ce5d6c12ba2b93f6d2b"
+hash = "ae5e009135f7cd67dd7825634d003be5480abc771fb2ba46da5ece58b4557089"
 metafile = true
 
 [[files]]
@@ -743,6 +743,11 @@ metafile = true
 [[files]]
 file = "mods/sukinugget.pw.toml"
 hash = "a351fff79c83f9a8a04f47df8a58c409901b0cae06242bcc937ac1ce952bb5b9"
+metafile = true
+
+[[files]]
+file = "mods/sukistack.pw.toml"
+hash = "5d63f1eea5a4063ceb9fc2a601b3e9454a8dcef3f9ff1d87530d800731c7cb79"
 metafile = true
 
 [[files]]
