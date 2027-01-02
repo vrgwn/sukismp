@@ -216,11 +216,6 @@ hash = "1979bd938e9ec05135dbda2fb6de05db8981abbed5f7c7ee25b1533d5dca1857"
 metafile = true
 
 [[files]]
-file = "mods/create-quartz-crusing.pw.toml"
-hash = "c33cc07aa59ab196b652ec792ef645ac0a917ed7ce226905e8963349ff86fca0"
-metafile = true
-
-[[files]]
 file = "mods/cristel-lib.pw.toml"
 hash = "26d1ab497ef70c80f9a429872faa0efcc308c36db4e8f42c78325a46b7f4c58c"
 metafile = true
