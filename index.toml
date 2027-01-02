@@ -136,11 +136,6 @@ hash = "cae73ff170f38b18a2d5c9eab5a311ee13ab76d359afbcc9153a292e47607d82"
 metafile = true
 
 [[files]]
-file = "mods/create-coal-recipe.pw.toml"
-hash = "baf76a2fd3167b75ce9d27ba91ff290e4d359cebb58872081ce10d5e38b91f4a"
-metafile = true
-
-[[files]]
 file = "mods/create-fluid-burner.pw.toml"
 hash = "1d4aab5e325cb72cc43e32559faef24ab797b701f47d0f9c2e9e9615e187c504"
 metafile = true
