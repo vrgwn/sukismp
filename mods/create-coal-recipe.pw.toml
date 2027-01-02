@@ -1,0 +1,13 @@
+name = "Create: Coal Recipe"
+filename = "create-coal-recipe-2.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/rDH5tdx9/versions/4dIK7IQm/create-coal-recipe-2.jar"
+hash-format = "sha512"
+hash = "88e777ad1d1d4ac80d5d206b6c8fd9c2f7da63aff99734f576a57cef0dd71d58f556f0e1903f4fbfaa38ba30f7fe8c64c412b51a4a2aadc013266055055521d4"
+
+[update]
+[update.modrinth]
+mod-id = "rDH5tdx9"
+version = "4dIK7IQm"

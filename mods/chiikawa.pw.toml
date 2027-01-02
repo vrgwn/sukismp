@@ -1,13 +1,13 @@
 name = "Chiikawa"
-filename = "chiikawa-fabric-26.3-0.1.5.jar"
+filename = "chiikawa-fabric-26.3-0.1.6.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/pT971QUb/versions/Iv8XBCfM/chiikawa-fabric-26.3-0.1.5.jar"
+url = "https://cdn.modrinth.com/data/pT971QUb/versions/6GzRoBT3/chiikawa-fabric-26.3-0.1.6.jar"
 hash-format = "sha512"
-hash = "30fd848c1ddb1115ebf36c29f38755166c92de45250b3ba7c116ebff6ba7b070fbd918db06dd2bab37a24985c38a82252290fd5de06537db755d48f45ea7860b"
+hash = "f320260d90ce4ef6fdfd7004025c75dfe8acf23654b0f9e75b480783a460e1a93af12148be88302ac02a1e4ab242c0952b2c23d631e1112974d97bfae4c16964"
 
 [update]
 [update.modrinth]
 mod-id = "pT971QUb"
-version = "Iv8XBCfM"
+version = "6GzRoBT3"

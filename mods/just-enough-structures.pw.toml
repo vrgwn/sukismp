@@ -1,13 +1,13 @@
 name = "Just Enough Structures"
-filename = "JustEnoughStructures-fabric-26.3-1.4.1.jar"
+filename = "JustEnoughStructures-fabric-26.3-1.4.2.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/FLDP7V2S/versions/xQpPGkgv/JustEnoughStructures-fabric-26.3-1.4.1.jar"
+url = "https://cdn.modrinth.com/data/FLDP7V2S/versions/AZCHz8i1/JustEnoughStructures-fabric-26.3-1.4.2.jar"
 hash-format = "sha512"
-hash = "15e013386396529029b92b3773ca7bf04b1a81891c0c0b935ab0f36f90a5323a4f04ed1833e741653ab2552d5abbc465f6455031559d8496c9812b79a49450b1"
+hash = "fea8e4e7feb7e10badb77aa5b0a75005684100998dbbea7a8743ba1307c2fec449a5ccbff3a8fe17fe1456ad836a1452499cd83c4bc0588e46ac2d12ec2f32ce"
 
 [update]
 [update.modrinth]
 mod-id = "FLDP7V2S"
-version = "xQpPGkgv"
+version = "AZCHz8i1"

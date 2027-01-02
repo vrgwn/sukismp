@@ -22,7 +22,7 @@ metafile = true
 
 [[files]]
 file = "mods/architectury-api.pw.toml"
-hash = "6bed3d935e2f950846ed0b3531d6f3cbb37af5b2f14bb32242846a4b606020f8"
+hash = "6b56a99cb143b931610a72877440284a10a2808ebf33fdda8f087f70c15725a3"
 metafile = true
 
 [[files]]
@@ -102,7 +102,7 @@ metafile = true
 
 [[files]]
 file = "mods/chiikawa.pw.toml"
-hash = "f650cc408d7db58b19147b5e78cee7d4c2b36efe4ac1b5c842806f73a1b6a988"
+hash = "097851eab96cc440af814438101dd6578adc6b8649a5726f00347ae79a9086e2"
 metafile = true
 
 [[files]]
@@ -127,12 +127,17 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "ef4310615bbda2318e1bdf23da64c8862f6a7890369f5752ab69899fee502d73"
+hash = "7844c6dce1753ac90247915190fe4237bc09e9298e9d7b7509d0ce2357c2b09c"
 metafile = true
 
 [[files]]
 file = "mods/crashexploitfixer.pw.toml"
 hash = "cae73ff170f38b18a2d5c9eab5a311ee13ab76d359afbcc9153a292e47607d82"
+metafile = true
+
+[[files]]
+file = "mods/create-coal-recipe.pw.toml"
+hash = "baf76a2fd3167b75ce9d27ba91ff290e4d359cebb58872081ce10d5e38b91f4a"
 metafile = true
 
 [[files]]
@@ -208,6 +213,11 @@ metafile = true
 [[files]]
 file = "mods/create-nerfad.pw.toml"
 hash = "1979bd938e9ec05135dbda2fb6de05db8981abbed5f7c7ee25b1533d5dca1857"
+metafile = true
+
+[[files]]
+file = "mods/create-quartz-crusing.pw.toml"
+hash = "c33cc07aa59ab196b652ec792ef645ac0a917ed7ce226905e8963349ff86fca0"
 metafile = true
 
 [[files]]
@@ -292,7 +302,7 @@ metafile = true
 
 [[files]]
 file = "mods/farmers-delight-refabricated.pw.toml"
-hash = "62fe727666f123ae0dfcf5b1116e2ee354851df1bf17405f7482d0adaa15be50"
+hash = "79d916962a689265df91e588d7467a1c4bddca0a393c791bef2a83f06a8ada0a"
 metafile = true
 
 [[files]]
@@ -382,7 +392,7 @@ metafile = true
 
 [[files]]
 file = "mods/just-enough-structures.pw.toml"
-hash = "90e510000caae57a7d78ac4dc1ea827f65b66ef2a1f2bdee137cc0cad8495ad1"
+hash = "2fae791d489ad81bc52884bb3893f93c2a0887cf95f67d5d651d76b248c65bf3"
 metafile = true
 
 [[files]]
@@ -642,7 +652,7 @@ metafile = true
 
 [[files]]
 file = "mods/railoptimization.pw.toml"
-hash = "61e8f078386109988db04c6bf53e058f2b6f954dda1e876dd3704cd1d59c877f"
+hash = "62abfcc8d7066ac7e4abb68e14cab128535be96804164af3e443ad06769be322"
 metafile = true
 
 [[files]]
@@ -662,7 +672,7 @@ metafile = true
 
 [[files]]
 file = "mods/rustic-delight.pw.toml"
-hash = "ae5e009135f7cd67dd7825634d003be5480abc771fb2ba46da5ece58b4557089"
+hash = "29fed041f26e18a0fd50363807d0d6dd7f18419b67678857dbd54735b1f1e0e2"
 metafile = true
 
 [[files]]
@@ -747,7 +757,7 @@ metafile = true
 
 [[files]]
 file = "mods/sukistack.pw.toml"
-hash = "5d63f1eea5a4063ceb9fc2a601b3e9454a8dcef3f9ff1d87530d800731c7cb79"
+hash = "0c0e2af018402b32edf324e521d98c15051188594c171599ba8b1e6b68207a51"
 metafile = true
 
 [[files]]
